@@ -30,7 +30,7 @@ Mục 2 và 3 nằm trong một tệp dùng chung giữa App và tiện ích c�
 
 - **WeatherKit (Apple Weather)**: App gửi tới Apple **toạ độ cố định của cảnh** (không phải vị trí của bạn) để lấy thời tiết hiện tại. App không dùng dịch vụ định vị, không xin quyền vị trí. Apple xử lý yêu cầu theo chính sách quyền riêng tư của Apple.
 - **App Store (StoreKit)**: mua bộ cảnh và khôi phục giao dịch đều do Apple xử lý. App chỉ nhận kết quả giao dịch đã ký từ Apple để biết cảnh nào đã mở; App không thấy và không lưu thông tin thanh toán của bạn.
-- **Mở khi đăng nhập**: App tự đăng ký mở cùng macOS bằng dịch vụ của hệ thống (bạn tắt được trong menu của App hoặc Cài đặt Hệ thống). Việc này không gửi dữ liệu đi đâu.
+- **Mở khi đăng nhập**: chỉ khi bạn bật «Mở khi đăng nhập» trong menu, App đăng ký mở cùng macOS bằng dịch vụ của hệ thống (tắt lại trong menu hoặc Cài đặt Hệ thống). Mặc định tắt. Việc này không gửi dữ liệu đi đâu.
 
 Ngoài WeatherKit và App Store, App không kết nối mạng.
 
@@ -68,7 +68,7 @@ Pho Window (Cửa Sổ Phố, "the App") is a Mac menu bar app: a pixel-art wind
 - **No data collection.** The App does not collect personally identifiable information. No analytics, advertising or tracking, including third parties.
 - **No device location.** Weather is fetched for the fixed coordinates of the scene you pick (Hoi An, Saigon, Da Lat, Hanoi), never your Mac's location. The App does not use Location Services.
 - **Stored on your Mac only** (in the sandbox of the App and its widget, deleted when you uninstall): (1) settings such as the chosen scene, window size and position, room mode, Dock icon, automatic Tet and Christmas scenes; (2) the latest weather for each scene; (3) the product IDs you have purchased, so the widget only draws unlocked scenes.
-- **Apple services.** WeatherKit (Apple Weather) receives the scene's fixed coordinates to return the current weather. Purchases and Restore Purchases are handled by the App Store; the App only receives Apple-signed transaction results and never sees your payment details. Launch at login uses a macOS system service and sends nothing. The App makes no other network connections.
+- **Apple services.** WeatherKit (Apple Weather) receives the scene's fixed coordinates to return the current weather. Purchases and Restore Purchases are handled by the App Store; the App only receives Apple-signed transaction results and never sees your payment details. Launch at login is off by default; if you turn it on in the menu, it uses a macOS system service and sends nothing. The App makes no other network connections.
 - **Permissions.** The App requests no access to location, camera, microphone, photos, contacts, calendars, screen recording or accessibility. It runs in the macOS App Sandbox.
 - **Children.** The App collects no data from anyone, including children, and contains no ads.
 - **Contact.** For privacy questions or support, see our [support page](https://trinhlailaptrinh.github.io/cua-so-pho-legal/).

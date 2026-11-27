@@ -31,8 +31,8 @@ Mở menu › «Khôi phục giao dịch» trên máy đó, đăng nhập cùng 
 **Cảnh tự đổi sang Tết hoặc Noel?**
 Nếu đã mua cảnh Tết hoặc Noel, App tự dùng cảnh đó trong mùa lễ (Tết: 23 tháng Chạp đến mùng 7 tháng Giêng; Noel: 15 đến 26 tháng 12), hết mùa thì về cảnh bạn chọn. Tắt bằng «Tự đổi sang cảnh Tết» / «Tự đổi sang cảnh Noel» trong menu.
 
-**Không muốn App mở cùng máy?**
-Tắt «Mở khi đăng nhập» trong menu.
+**Muốn App mở cùng máy?**
+Bật «Mở khi đăng nhập» trong menu (mặc định tắt).
 
 **Gỡ App thì dữ liệu ra sao?**
 Cài đặt và thời tiết gần nhất chỉ nằm trên máy và bị xoá khi gỡ App. Cảnh đã mua gắn với Apple ID, khôi phục được khi cài lại.
